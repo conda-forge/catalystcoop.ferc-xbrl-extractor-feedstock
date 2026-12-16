@@ -1,13 +1,13 @@
 {% set name = "catalystcoop.ferc_xbrl_extractor" %}
-{% set version = "1.11.2" %}
+{% set version = "1.12.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/70/3a/fb6b6c08268c89eb6bf4365265e4306bc1c7fb989be69ed3eac9ece54cce/catalystcoop_ferc_xbrl_extractor-{{ version }}.tar.gz
-  sha256: 4940c4ee7d40ff51f7ea5f790932c80e4e614e6933d39109504addd5cbeaaa02
+  url: https://files.pythonhosted.org/packages/5a/d6/f3cd24369ebc73d11ddd0433f31f0f5db06db38995f9ba0627bb292a48a1/catalystcoop_ferc_xbrl_extractor-{{ version }}.tar.gz
+  sha256: 7c0a34071d8daee4c38148559e20affe04dbfe776379eeec0c863e7bd03b28a5
 
 build:
   entry_points:
